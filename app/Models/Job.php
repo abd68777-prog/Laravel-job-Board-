@@ -2,6 +2,8 @@
 
 namespace App\Models;
 
+use Laravel\Pail\Options;
+
 
 class Job 
 {
@@ -11,5 +13,4 @@ class Job
         ['title'=>'graphic Deisgner','Salary'=> '1000$'],
     ];  
     }
- 
-}
+};
